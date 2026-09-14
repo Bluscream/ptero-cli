@@ -1,0 +1,9 @@
+.references/
+/bin/
+/dist/
+/build/
+.env
+.env.*
+*.test
+*.AppImage
+coverage.out

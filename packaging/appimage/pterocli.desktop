@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=ptero-cli
+GenericName=Pterodactyl panel client
+Comment=Manage Pterodactyl game servers from the terminal
+Exec=pterocli
+Icon=pterocli
+Categories=Utility;ConsoleOnly;Network;
+Terminal=true
+Keywords=pterodactyl;pelican;gameserver;panel;

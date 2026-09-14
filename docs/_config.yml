@@ -1,0 +1,6 @@
+title: ptero-cli
+description: Manage a Pterodactyl game server panel from the command line, from one static binary.
+theme: jekyll-theme-cayman
+show_downloads: true
+github:
+  repository_url: https://github.com/Bluscream/ptero-cli

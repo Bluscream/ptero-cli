@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="console-application">
+  <id>io.github.bluscream.pterocli</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Unlicense</project_license>
+  <name>ptero-cli</name>
+  <summary>Manage Pterodactyl game servers from the terminal</summary>
+  <description>
+    <p>
+      A single static binary for a Pterodactyl panel: power control, console commands,
+      files, backups, databases, schedules, subusers, allocations, startup variables,
+      and panel-wide administration.
+    </p>
+    <p>No telemetry and no runtime dependencies. Credentials are read from the environment and never written to disk.</p>
+  </description>
+  <url type="homepage">https://github.com/Bluscream/ptero-cli</url>
+  <url type="bugtracker">https://github.com/Bluscream/ptero-cli/issues</url>
+  <provides><binary>pterocli</binary></provides>
+  <categories><category>Utility</category><category>Network</category></categories>
+</component>
